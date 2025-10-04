@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8" />
+
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+    <title>Food Ordering System</title>
+
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.8.1/core.css" />
+
+    <script type="module" src="https://pyscript.net/releases/2025.8.1/core.js"></script>
+
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <style> 
+
+        body {
+
+            background-image: url("https://images.unsplash.com/photo-1690983322857-0811d47fedfc?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Y29va2luZyUyMGJhY2tncm91bmR8ZW58MHx8MHx8fDA%3D");   background-repeat: no-repeat; background-size: cover; background-attachment: fixed; font-style: italic; color: white; padding: 20px;  font-family: sans-serif;
+
+        }
+
+        .bck {
+
+		background-color: rgba(255, 255, 255, 0.5); padding: 20px; border-radius: 20px; margin: 20px;
+
+        }
+
+        .bck2 {
+
+            background-image: linear-gradient(rgb(0, 0, 0), rgb(16, 0, 138)); border-radius: 20px;
+
+        }
+
+        .bck3 {
+
+		background-color: rgba(0, 0, 0, 0.5); padding: 20px; border-radius: 20px; margin: 20px;
+
+        }
+
+        summary {
+
+            font-size: 20px; font-weight: bold; cursor: pointer; color: white;
+
+        }
+
+        .bck4 {
+
+            background-color: rgb(16, 0, 138, 0.5); padding: 20px; border-radius: 20px; margin: 20px;
+
+        }
+
+        label {
+
+            color: white;
+
+        }
+
+    </style>
+
+</head>
+
+<body class="container mt-4"> 
+    
+    <script type="py" src="Main3.py"></script>
+
+    <nav class="navbar navbar-expand-md bg-dark navbar-dark fixed-top"> <!-- Navbar -->
+		
+		<div class="container-fluid">
+			
+			<img src="logo.png" class="rounded circle mx-auto d-block" style="width: 50px; height: 50px;">
+
+			<div class="collapse navbar-collapse">
+				
+				<ul class="navbar-nav me-auto">
+					
+					<li class="nav-item">
+						
+						<a class="nav-link" href="index.html"><button class="btn btn-outline-light">Home</button></a>
+
+					</li>
+
+					<li class="nav-item">
+						
+						<a class="nav-link" href="Page.html"><button class="btn btn-outline-light">Order Food!</button></a>
+
+					</li>
+
+					<li class="nav-item">
+						
+						<a class="nav-link" href="Contact_us.html"><button class="btn btn-outline-light">Contact Us!</button></a>
+
+					</li>
+
+				</ul>
+
+				<form class="d-flex">
+					
+					<input class="form-control" type="text" placeholder="Search..." style="margin-right: 20px;">
+					<button class="btn btn-active btn-primary" type="button">Search</button>
+
+				</form>
+
+			</div>
+
+		</div>
+
+	</nav>
+
+    <br><br><br>
+
+    <div class="bck2">
+    
+        <div class="text-center text-dark p-3 rounded">
+
+            <h1 id="storename" class="bck"></h1>
+
+        </div>
+
+    </div>
+
+    <br><br>
+
+    <div class="card mt-4">
+
+        <div class = "card-header bg-dark">
+
+            <div class="row">
+
+                <div class="col-md-6">
+
+                    <div class="bck3">
+
+                        <h2 style="text-align: center; color: white;">Phone Number</h2>
+
+                        <br>
+
+                        <p style="text-align: center; color: white;">02798432479</p>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-6">
+
+                    <div class="bck3">
+
+                        <h2 style="text-align: center; color: white;">Email</h2>
+
+                        <br>
+
+                        <p style="text-align: center; color: white;">Nascar@blah.com</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="bck3">
+
+                <h2 style="text-align: center; color: white;">Location</h2>
+
+                <br>
+
+                <p style="text-align: center; color: white;">Somewhere</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="card mt-4">
+
+        <div class="card-header bg-dark">
+
+            <center>
+
+            <br><br>
+
+            <div class="bck4"><h2 style="color: white;">Feedback Form</h2></div>
+
+            </center>
+
+            <br><br>
+
+            <div class="container">
+                        
+                <form action="ThankYou.html"> <!-- Form -->
+                            
+                    <div class="row">
+                                
+                        <div class="col-md-12">
+
+                            <center>
+                                    
+                            <label for="name">Name:</label>
+
+                            <br>
+                                    
+                            <input type="text" name="name" id="name" class="form-control" required>
+
+                            </center>
+
+                        </div>
+
+                    </div>
+
+                            
+                    <div class="row">
+                                
+                        <div class="col-md-6">
+
+                            <center>
+                                    
+                            <label for="Email">Email:</label>
+
+                            <br> 
+
+                            <input type="email" name="Email" class="form-control" required>
+
+                            </center>
+
+                        </div>
+
+                        <div class="col-md-6">
+
+                            <center>
+
+                            <label for="phonenumber">Phone Number:</label>
+
+                            <br>
+                                    
+                            <input type="text" name="phonenumber" id="phonenumber" class="form-control" required>
+
+                            </center>
+
+                        </div>
+
+                    </div>
+
+                    <br><br>
+                        
+                    <label id="size" for="why">Remarks?</label>
+
+                    <br><br>
+
+                    <textarea rows="4" cols="145" placeholder="Type your answer here..." class="form-control" required></textarea>
+
+                    <br><br>
+
+                    <label id="size" for="why">Feedback!</label>
+
+                    <br><br>
+
+                    <textarea rows="4" cols="145" placeholder="Type your answer here..." class="form-control" required></textarea>
+
+                    <br><br>
+
+                <center>
+
+                    <input type="submit" id="submit" name="submit" value="Submit" class="btn btn-outline-light">
+
+                </center>
+
+                </form>
+
+            </div>
+
+            <br><br><br>
+
+        </div>
+
+    </div>
+    
+</body>
+
+</html>

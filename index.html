@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8" />
+
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+    <title>Shelfer's Haven</title>
+
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.8.1/core.css" />
+
+    <script type="module" src="https://pyscript.net/releases/2025.8.1/core.js"></script>
+
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <style> 
+
+        body {
+
+            background-image: url("https://images.unsplash.com/photo-1690983322857-0811d47fedfc?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Y29va2luZyUyMGJhY2tncm91bmR8ZW58MHx8MHx8fDA%3D");   background-repeat: no-repeat; background-size: cover; background-attachment: fixed; font-style: italic; color: white; padding: 20px;  font-family: sans-serif;
+
+        }
+
+        .bck {
+
+		background-color: rgba(255, 255, 255, 0.5); padding: 20px; border-radius: 20px; margin: 20px;
+
+        }
+
+        .bck2 {
+
+            background-image: linear-gradient(black, white); border-radius: 20px;
+
+        }
+
+        .bck3 {
+
+		background-color: rgba(0, 0, 0, 0.5); padding: 20px; border-radius: 20px; margin: 20px;
+
+        }
+
+        img {
+
+            border-radius: 20px;
+
+        }
+
+    </style>
+
+</head>
+
+<body class="container mt-4"> 
+    
+    <script type="py" src="Main1.py"></script>
+
+    <nav class="navbar navbar-expand-md bg-dark navbar-dark fixed-top"> <!-- Navbar -->
+		
+		<div class="container-fluid">
+			
+			<img src="logo.png" class="rounded circle mx-auto d-block" style="width: 50px; height: 50px;">
+
+			<div class="collapse navbar-collapse">
+				
+				<ul class="navbar-nav me-auto">
+					
+					<li class="nav-item">
+						
+						<a class="nav-link" href="index.html"><button class="btn btn-outline-light">Home</button></a>
+
+					</li>
+
+					<li class="nav-item">
+						
+						<a class="nav-link" href="Page.html"><button class="btn btn-outline-light">Order Food!</button></a>
+
+					</li>
+
+					<li class="nav-item">
+						
+						<a class="nav-link" href="Contact_us.html"><button class="btn btn-outline-light">Contact Us!</button></a>
+
+					</li>
+
+				</ul>
+
+				<form class="d-flex">
+					
+					<input class="form-control" type="text" placeholder="Search..." style="margin-right: 20px;">
+					<button class="btn btn-active btn-primary" type="button">Search</button>
+
+				</form>
+
+			</div>
+
+		</div>
+
+	</nav>
+
+    <br><br><br>
+
+    <div class="bck2">
+    
+        <div class="text-center text-dark p-3 rounded">
+
+            <h1 id="storename" class="bck"></h1>
+
+            <b>
+
+            <p id="ownername"></p> <!-- Owner's Name -->
+
+            <p id="yearfounded"></p> <!-- Year Founded -->
+
+            </b>
+
+        </div>
+
+    </div>
+
+    <div class="card mt-4">
+
+        <div class = "card-header bg-dark">
+
+            <center>
+
+                <h4 style="color: white; ">Menu</h4>
+
+                <br><br>
+
+                <table class="table table-bordered table-striped table-hover"> <!-- Table -->
+
+                    <thead class="table-dark">
+
+                        <tr>
+
+                            <th class="text-center align-middle">Food</th>
+                         
+                            <th class="text-center align-middle">Price</th>
+
+                        </tr>
+
+                    </thead>
+
+                        <tr>
+
+                            <td class="text-center align-middle">
+                                
+                                <P class="bck3">Chicken Burger</P>
+
+                                <img src="https://www.datocms-assets.com/129288/1725393944-moist-chicken-burgers.jpg" alt="Chicken Burger" width="250" height="150">
+
+                            </td>
+
+                            <td class="text-center align-middle" id="cost_1"></td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td class="text-center align-middle">
+                                
+                                <p class="bck3">Steak Burger</p>
+                            
+                                <img src="https://somuchfoodblog.com/wp-content/uploads/2023/01/steakhouse-burger12.jpg" alt="Steak Burger" width="100" height="150">
+                            
+                            </td>
+
+                            <td class="text-center align-middle" id="cost_2"></td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td class="text-center align-middle">
+                                
+                                <p class="bck3">Shawarma</p>
+                            
+                                <img src="https://fishandmeat.hk/wp-content/uploads/2025/05/arabic-chicken-shawarma-sandwich-recipe-1747792750.jpg" alt="Shawarma" width="250" height="150">
+                                
+                            </td>
+
+                            <td class="text-center align-middle" id="cost_3"></td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td class="text-center align-middle">
+                                
+                                <p class="bck3">Rice and Chicken</p>
+                            
+                                <img src="https://www.thespruceeats.com/thmb/XDBL9gA6A6nYWUdsRZ3QwH084rk=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/SES-chicken-biryani-recipe-7367850-hero-A-ed211926bb0e4ca1be510695c15ce111.jpg" alt="Rice and Chicken" width="250" height="150">
+                                
+                            </td>
+
+                            <td class="text-center align-middle" id="cost_4"></td>
+
+                        </tr>
+
+                </table>
+
+                <h6 style="color: white; " id="tax"></h6>
+            
+            </center>
+
+
+        </div>
+
+    </div>
+
+    <br><br>
+
+    <div class="card mt-4">
+
+        <div class = "card-header bg-dark">
+
+            <center>
+
+                <br>
+
+                <a class="nav-link" href="Page.html"><button class="btn btn-light btn-lg">Ready to Order?</button></a> <!-- Button to Order Food -->
+
+                <br>
+            
+            </center>
+
+
+        </div>
+
+    </div>
+
+    <br><br><br>
+    
+</body>
+
+</html>
